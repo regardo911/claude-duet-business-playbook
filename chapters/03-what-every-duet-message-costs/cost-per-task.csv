@@ -1,0 +1,8 @@
+unit:,
+#,Task,Balance before,Balance after,Cost
+1,Reply draft,,,
+2,Brief on demand,,,
+3,Scheduled check,,,
+4,Connector lookup,,,
+5,Browser task,,,
+6,"(optional) same lookup, connector",,,
